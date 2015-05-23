@@ -1,6 +1,6 @@
 # Pre-requisites
 
-It requires `ack`, `ctags`, `git`, and `curl` .
+It requires `the_silver_searcher`, `ctags`, `git`, and `curl` .
 The recommended way of installing them is using
 [Homebrew](http://mxcl.github.com/homebrew/) on OSX. On Linux,
 you can use your distribution's package management system.
